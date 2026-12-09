@@ -1,0 +1,6 @@
+lion-pytorch
+matplotlib
+numpy
+scikit-learn
+torch
+torch-optimizer

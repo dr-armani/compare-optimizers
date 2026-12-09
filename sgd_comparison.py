@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1uW1UC6tO6EnxutHwJ-ONseTTJ8-jWy3M
 """
 
-!pip install torch-optimizer lion-pytorch -q
+# Install: pip install -r requirements.txt
 
 import copy
 import random
